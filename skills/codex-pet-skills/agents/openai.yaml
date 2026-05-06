@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Pet Skills"
+  short_description: "Create and package Codex desktop pets."
+  default_prompt: "Use $codex-pet-skills to create a Codex desktop pet from my character reference."
